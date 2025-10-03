@@ -1,0 +1,34 @@
+/* src/index.css */
+
+body {
+  font-family: sans-serif;
+  background-color: #121212;
+  color: #f0f0f0;
+  margin: 0;
+  padding: 0;
+}
+
+/* Mengatur seluruh konten agar berada di tengah */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* Judul halaman */
+h1 {
+  text-align: center;
+  color: #bb86fc;
+  margin-bottom: 20px; /* Tambahkan jarak di bawah judul */
+}
+
+/* Mengatur wadah untuk kartu siswa */
+.container-siswa {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
